@@ -1,0 +1,9 @@
+const I={th:{app:'Card Wallet',cards:'บัตร',pick:'เลือกบัตร',stmt:'Statement',year:'สรุปปี',
+ dining:'อาหาร/ร้านอาหาร',grocery:'ซูเปอร์มาร์เก็ต',fuel:'น้ำมัน',online:'ออนไลน์',travel:'ท่องเที่ยว',overseas:'ต่างประเทศ',shopping:'ห้าง/ช้อปปิ้ง',other:'ทั่วไป',
+ addCard:'+ เพิ่มบัตร',name:'ชื่อบัตร',issuer:'ธนาคาร',color:'สี',benefits:'สิทธิประโยชน์',rate:'อัตรา (%)',cap:'เพดานรางวัล/เดือน (0=ไม่จำกัด)',addBen:'+ เพิ่มสิทธิ',save:'บันทึก',del:'ลบ',edit:'แก้ไข',
+ cat:'หมวดการใช้จ่าย',amt:'ยอดที่จะจ่าย (บาท)',best:'แนะนำ',reward:'ได้รับ',capLeft:'เพดานคงเหลือ',nocard:'ยังไม่มีบัตร เพิ่มที่แท็บ บัตร',month:'เดือน',card:'บัตร',spent:'ยอดใช้จ่าย (บาท)',earned:'รางวัลที่ได้เดือนนี้ (ไม่บังคับ)',total:'รวม',hist:'ประวัติ',noben:'ไม่มีสิทธิในหมวดนี้ (ใช้อัตราทั่วไป)',export:'สำรองข้อมูล',import:'นำเข้า',confirm:'ลบรายการนี้?',cancel:'ยกเลิก',ytd:'ยอดรวมปี',login:'เข้าสู่ระบบด้วย Google',logout:'ออกจากระบบ',type:'ชนิด',cash:'เงินคืน',pts:'แต้ม'},
+en:{app:'Card Wallet',cards:'Cards',pick:'Pick Card',stmt:'Statement',year:'Yearly',
+ dining:'Dining',grocery:'Grocery',fuel:'Fuel',online:'Online',travel:'Travel',overseas:'Overseas',shopping:'Shopping',other:'General',
+ addCard:'+ Add card',name:'Card name',issuer:'Issuer',color:'Color',benefits:'Benefits',rate:'Rate (%)',cap:'Monthly reward cap (0=none)',addBen:'+ Add benefit',save:'Save',del:'Delete',edit:'Edit',
+ cat:'Spending category',amt:'Amount to spend (THB)',best:'Best',reward:'Earn',capLeft:'Cap left',nocard:'No cards yet. Add one in Cards tab',month:'Month',card:'Card',spent:'Statement total (THB)',earned:'Reward earned this month (optional)',total:'Total',hist:'History',noben:'No benefit for this category (using general rate)',export:'Backup',import:'Import',confirm:'Delete this item?',cancel:'Cancel',ytd:'Year total',login:'Sign in with Google',logout:'Sign out',type:'Type',cash:'Cashback',pts:'Points'}};
+export {I};
