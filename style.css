@@ -1,0 +1,24 @@
+:root{--p:#4f46e5;--bg:#f4f5fb;--c:#fff;--t:#1f2340;--m:#6b7090;--ok:#16a34a;--r:16px}
+*{box-sizing:border-box}input[type=color]{height:44px;padding:4px}body{margin:0;font-family:system-ui,"Noto Sans Thai",sans-serif;background:var(--bg);color:var(--t);padding-bottom:140px}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:var(--p);color:#fff;position:sticky;top:0;z-index:5}
+header h1{font-size:18px;margin:0}button,select,input{font:inherit}
+.lang{background:#ffffff33;color:#fff;border:0;border-radius:20px;padding:6px 12px}
+main{padding:14px;max-width:640px;margin:auto}
+.card{background:var(--c);border-radius:var(--r);padding:14px;margin-bottom:12px;box-shadow:0 1px 4px #0001}
+.cc{color:#fff;border-radius:var(--r);padding:14px;margin-bottom:12px}
+.cc h3{margin:0 0 2px}.cc small{opacity:.85}
+.ben{display:flex;justify-content:space-between;font-size:14px;padding:4px 0;border-top:1px solid #fff3}
+label{display:block;font-size:13px;color:var(--m);margin:10px 0 4px}
+input,select{width:100%;padding:11px;border:1px solid #d9dcec;border-radius:10px;background:#fff}
+.btn{background:var(--p);color:#fff;border:0;border-radius:12px;padding:12px 16px;width:100%;margin-top:12px;font-weight:600}
+.btn.s{background:#e8e9f8;color:var(--p);width:auto;margin:0;padding:8px 12px;font-size:13px}
+.btn.d{background:#fee2e2;color:#b91c1c}
+.row{display:flex;gap:8px}.row>*{flex:1}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#fff;border-top:1px solid #e3e5f3;padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;border:0;background:none;padding:10px 2px;color:var(--m);font-size:12px}
+nav button.on{color:var(--p);font-weight:700}nav span{display:block;font-size:20px}
+.rank{display:flex;align-items:center;gap:10px}.no{width:30px;height:30px;border-radius:50%;background:#e8e9f8;color:var(--p);display:grid;place-items:center;font-weight:700}
+.best{border:2px solid var(--ok)}.best .no{background:var(--ok);color:#fff}
+.big{font-size:22px;font-weight:700;color:var(--ok)}.m{color:var(--m);font-size:13px}
+.bar{height:10px;background:#e8e9f8;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--p)}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:6px 4px;text-align:right;border-bottom:1px solid #eee}td:first-child,th:first-child{text-align:left}
